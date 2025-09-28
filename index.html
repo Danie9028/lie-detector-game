@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌟 Ultimate Lie Detector Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <button id="gearBtn" title="Settings">⚙️</button>
+  <button id="themeToggle" title="Toggle Theme">🌙</button>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+  <h1 class="title">🌟 Ultimate Lie Detector</h1>
+
+  <!-- Timer, Score, Achievements -->
+  <p id="timer">⏱ Time Left: 15s</p>
+  <p id="score">Score: 0 | 🏆 High Score: <span id="high-score">0</span></p>
+  <p id="achievements">🎖️ Achievements: None</p>
+
+  <!-- Chat Box -->
+  <div id="chat-box" class="chat-box"></div>
+
+  <!-- Options -->
+  <div class="options">
+    <button id="trueBtn">✅ True</button>
+    <button id="falseBtn">❌ False</button>
+  </div>
+
+  <!-- Next Button -->
+  <button id="next-btn" hidden>➡️ Next</button>
+
+  <!-- Leaderboard -->
+  <div id="leaderboard" class="leaderboard"></div>
+</div>
+
+<!-- Settings Panel -->
+<aside id="settingsPanel" class="settings-panel" hidden>
+  <h2>⚙️ Settings</h2>
+  <label>⏳ Timer Duration: <span id="timerValue">15</span>s</label>
+  <input type="range" id="timerRange" min="5" max="30" value="15" step="1">
+
+  <label>⚡ Chat Speed: <span id="speedValue">500</span>ms</label>
+  <input type="range" id="speedRange" min="100" max="1500" value="500" step="50">
+
+  <label>🎯 Difficulty:</label>
+  <select id="difficultySelect">
+    <option value="easy">Easy</option>
+    <option value="medium" selected>Medium</option>
+    <option value="hard">Hard</option>
+  </select>
+
+  <label>
+    <input type="checkbox" id="soundToggle" checked> 🔊 Sound
+  </label>
+
+  <button id="closeSettingsBtn">Close</button>
+</aside>
+
+<!-- Sound Effects -->
+<audio id="correctSound" src="https://assets.mixkit.co/sfx/preview/mixkit-game-success-alert-2039.mp3"></audio>
+<audio id="wrongSound" src="https://assets.mixkit.co/sfx/preview/mixkit-wrong-answer-fail-notification-946.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
